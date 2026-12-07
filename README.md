@@ -70,15 +70,6 @@ I am a Full Stack Developer with over 5 years of experience building scalable, h
 
 ---
 
-### GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=irfangani&show_icons=true&theme=transparent&hide_border=true&title_color=38B2AC&icon_color=38B2AC&text_color=ffffff" alt="GitHub Stats" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=irfangani&layout=compact&theme=transparent&hide_border=true&title_color=38B2AC&text_color=ffffff" alt="Top Languages" width="48%"/>
-</p>
-
----
-
 ### Let's Connect
 
 Whether you want to discuss a new project, talk about optimizing large-scale applications, or just say hi—my inbox is always open!
